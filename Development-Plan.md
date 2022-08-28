@@ -3,35 +3,54 @@ The application will be implemented in 3 iterations. Each iteration has a durati
 ## Timeline
 
 | Iteration | Features                            | 
-|-----------|:------------------------------------|
-|     1     | Display list of polls               | 
-|           | Can vote for a choice in a poll     | 
-|           | Can see total votes for each poll choice   |
+|:---------:|:------------------------------------|
+|     1     | Display a list of poll questions    | 
+|           | Can vote for a choice in a selected poll     | 
+|           | Can see total votes for each choice in a poll   |
 |           | Polls have a start date & only visible on/after this date   |
-|     2     | Polls have an end date. No voting after the end date.       | 
+|     2     | Polls have an end date. No voting allowed after the end date.  | 
 |           | Poll Question has additional methods to facilitate poll management code. |
 |           | Improve navigation.                                         |
-|           | Return an error screen if user enters URL of a poll not yet published |
+|           | If user enters URL of a poll not yet published then redirect him to polls list page. |
 |           | Separate configuration information from code.               |
+|           | Automate running of unit tests and code coverage.           |
 |     3     | Authentication of users in order to vote.                   |
 |           | Each user has only one vote per poll question.              |
 |           | A user can change his previous vote while a poll is open.   |
 |           | Provide instructions for installing and running application. |
 |           | Provide sample data for polls, and instructions how to import it. |
 
+### Milestones
+
+| Iteration  | Milestone              |
+|:----------:|:-----------------------|
+|      1     | Application displays a list of active polls and allows voting on each poll. |
+|            | Application shows total "votes" for each choice in a polls. Results are persistent across restart. |
+|      2     | Ending date of a poll is enforced.     |
+|            | User can easily return to polls list from any page. |
+|            | If a URL of unpublished poll is entered, user is redirected to polls list page. |
+|      3     | Users can login and logout. |
+|            | Logged-in users can vote, but allowed only 1 vote per poll.  Can change their vote. |
+
 ## Software Process
 
 - Iterative and Incremental Development with 1 week iterations
-- Github Flow to manage development
+- Iteration plan with goal, milestones, and tasks updated before start of each iteration
+- Project board and Issue Tracker are kept up-to-date and show actual status
+- Github Flow to manage development using branches
 - Unit testing and code review of all code
-- Retrospective at the end of each week. A summary of findings will be added to the Iteration Plan.
-- Github as remote code repository
-- Github Project for work management
-- 
+- Retrospective at the end of each week. A summary of findings is added to each Iteration Plan.
+
 ## Technology and Tools
 
 - Python
 - Django
-- Python extensions for some features, such as `python-decouple` to externalize configuration
+- Python extensions as needed, such as `python-decouple` to externalize configuration
 - Github as remote code repository
 - Github Project for tasks and work management
+- *Add your own technology & tools. You should update this during the project if you add/change your tools.*
+
+## Open Issues
+
+- How to respond to Pull Requests on an individual project?
+- Do we have time to add deployment as a feature?
