@@ -7,14 +7,14 @@ The application will be implemented in 3 iterations. Each iteration has a durati
 |     1     | Display a list of poll questions    | 
 |           | Can vote for a choice in a selected poll     | 
 |           | Can see total votes for each choice in a poll   |
-|           | Polls have a start date & only visible on/after this date   |
-|     2     | Polls have an end date. No voting allowed after the end date.  | 
-|           | Poll Question has additional methods to facilitate poll management code. |
-|           | Improve navigation.                                         |
+|           | A Poll has a start date & is visible only on/after this date   |
+|     2     | A Poll have an end date. No voting allowed after the end date.  | 
+|           | Poll Question has additional methods as specified. |
+|           | Improve navigation: user can easily return to polls list screen from any page.        |
 |           | If user enters URL of a poll not yet published then redirect him to polls list page. |
-|           | Separate configuration information from code.               |
+|           | Separate configuration data from code.               |
 |           | Automate running of unit tests and code coverage.           |
-|     3     | Authentication of users in order to vote.                   |
+|     3     | User must authenticate (login) in order to vote.            |
 |           | Each user has only one vote per poll question.              |
 |           | A user can change his previous vote while a poll is open.   |
 |           | Provide instructions for installing and running application. |
