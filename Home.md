@@ -1,4 +1,4 @@
-# KU Polls Online Survey & Polls
+# KU Polls Application
 
 [[Vision Statement]] <br>
 [[Development Plan]] <br>
