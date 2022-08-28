@@ -1,3 +1,9 @@
+> The Project Plan (_aka_ Development Plan) describes
+> - what you're going to do
+> - how you're going to do it
+> - how long it will take
+> - resources you need
+
 The application will be implemented in 3 iterations. Each iteration has a duration of 1 week.
 
 ## Timeline
