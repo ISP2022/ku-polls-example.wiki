@@ -1,4 +1,3 @@
-# KU Polls Vision Statement
 
 > Why Care About a Vision Statement?
 >
