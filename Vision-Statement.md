@@ -10,7 +10,7 @@
 >
 > Many projects favor a short vision statement using
 > a template such as [this one](https://www.atlascode.com/blog/creating-a-software-product-vision-statement/).
-> Others write a more detailed Vision that may be several pages long.
+> Others write a detailed Vision that is several pages long. [Advantis](https://www.edvantis.com/blog/project-vision-in-software-development/) has good suggestions on how to create a software project vision.
 
 
 ## Background
@@ -21,7 +21,7 @@ These polls or surveys provide input for making decisions,
 planning events, and learning others' preferences and ideas.
 
 The most common poll/survey questions are multiple choice, 
-where the poll taker selects a choice from a list of choices.
+where the poll taker selects from a list of choices. Some poll questions accept a free-form textual response.
 
 There are applications for this on the Internet,
 such as Google Forms and SurveyMonkey, but they all
@@ -29,7 +29,7 @@ have limitations or unwanted features.
 Google Forms is clumsy and has no automatic way to set a start and end date.
 
 SurveyMonkey has limits on free forms, including limits on the
-number of survey items and number of responses.
+number of survey items and number of responses. And no way to limit respondents to people at KU.
 
 ## Vision
 
