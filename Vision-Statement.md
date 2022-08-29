@@ -7,7 +7,6 @@
 > A Vision Statement is an important part of a project.
 > A Vision should unify everyone's understanding of the purpose
 > of the project, who is affected, and what the intended outcome is.    
-> A Vision answers the questions
 >
 > Many projects favor a short vision statement using
 > a template such as [this one](https://www.atlascode.com/blog/creating-a-software-product-vision-statement/).
