@@ -11,15 +11,18 @@ The application will be implemented in 3 iterations. Each iteration has a durati
 | Iteration | Features                            | 
 |:---------:|:------------------------------------|
 |     1     | Display a list of poll questions    | 
-|           | Can vote for a choice in a selected poll     | 
-|           | Can see total votes for each choice in a poll   |
-|           | A Poll has a start date & is visible only on/after this date   |
-|     2     | A Poll have an end date. No voting allowed after the end date.  | 
+|           | Visitor can select a poll and submit vote for a choice. His vote is added to the total.     | 
+|           | Visitor can see total votes for each choice in a poll   |
+|           | A Poll has a start date & is visible only on and after this date   |
+|           | Administrator can add or modify poll questions and choices   |
+|     2     | A Poll has an end date. No voting allowed after the end date.  | 
 |           | Poll Question has additional methods as specified. |
-|           | Improve navigation: user can easily return to polls list screen from any page.        |
+|           | Improve navigation: user can return to polls list screen from any page or view results w/o voting.  |
+|           | It is not necessary to use browser "Back" button to navigate between polls screens. |
 |           | If user enters URL of a poll not yet published then redirect him to polls list page. |
-|           | Separate configuration data from code.               |
-|           | Automate running of unit tests and code coverage.           |
+|           | Separate sensitive configuration data from code.               |
+|           | Automate running of unit tests.                             |
+|           | Add code coverage to measure how well unit tests cover our code.  |          |
 |     3     | User must authenticate (login) in order to vote.            |
 |           | Each user has only one vote per poll question.              |
 |           | A user can change his previous vote while a poll is open.   |
