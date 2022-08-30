@@ -34,12 +34,12 @@ The application will be implemented in 3 iterations. Each iteration has a durati
 | Iteration  | Milestone              |
 |:----------:|:-----------------------|
 |      1     | Application displays a list of active polls and allows voting on each poll. |
-|            | Application shows total "votes" for each choice in a polls. Results are persistent across restart. |
+|            | Application shows total "votes" for each choice in a poll. Results are persistent across restart. |
 |      2     | Ending date of a poll is enforced.     |
-|            | User can easily return to polls list from any page. |
+|            | User can easily return to polls list from any page. Does not need to use browser "Back" button. |
 |            | If a URL of unpublished poll is entered, user is redirected to polls list page. |
 |      3     | Users can login and logout. |
-|            | Logged-in users can vote, but allowed only 1 vote per poll.  Can change their vote. |
+|            | Logged-in users can vote, but allowed only 1 vote per poll.  User can change his/her vote on a poll. |
 
 ## Software Process
 
@@ -56,7 +56,7 @@ The application will be implemented in 3 iterations. Each iteration has a durati
 - Django
 - Python extensions as needed, such as `python-decouple` to externalize configuration
 - Github as remote code repository
-- Github Project for tasks and work management
+- Github Project for backlog, tasks, and work management
 - *Add your own technology & tools. You should update this during the project if you add/change your tools.*
 
 ## Open Issues
