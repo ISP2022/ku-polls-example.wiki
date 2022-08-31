@@ -16,13 +16,14 @@ The application will be implemented in 3 iterations. Each iteration has a durati
 |           | A Poll has a start date & is visible only on and after this date   |
 |           | Administrator can add or modify poll questions and choices   |
 |     2     | A Poll has an end date. No voting allowed after the end date.  | 
-|           | Poll Question has additional methods as specified. |
-|           | Improve navigation: user can return to polls list screen from any page or view results w/o voting.  |
+|           | Question has methods for `is_published` and `can_vote` with unit tests.  |
+|           | Navigation: user can return to polls list screen from any page or view results w/o voting.|
+|           | Navigation: user can go directly to poll results page from the index.|
 |           | It is not necessary to use browser "Back" button to navigate between polls screens. |
 |           | If user enters URL of a poll not yet published then redirect him to polls list page. |
 |           | Separate sensitive configuration data from code.               |
 |           | Automate running of unit tests.                             |
-|           | Add code coverage to measure how well unit tests cover our code.  |          |
+|           | Add code coverage to measure how well unit tests cover our code.    |
 |     3     | User must authenticate (login) in order to vote.            |
 |           | Each user has only one vote per poll question.              |
 |           | A user can change his previous vote while a poll is open.   |
