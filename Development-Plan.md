@@ -24,7 +24,9 @@ The application will be implemented in 3 iterations. Each iteration has a durati
 |           | Separate sensitive configuration data from code.               |
 |           | Automate running of unit tests.                             |
 |           | Add code coverage to measure how well unit tests cover our code.    |
+|           | Improve formatting of poll detail and poll results page. Layout things in columns. |
 |     3     | User must authenticate (login) in order to vote.            |
+|           | Unauthenticated users cannot vote, and poll detail page has a link to login page. |
 |           | Each user has only one vote per poll question.              |
 |           | A user can change his previous vote while a poll is open.   |
 |           | Provide instructions for installing and running application. |
@@ -63,4 +65,4 @@ The application will be implemented in 3 iterations. Each iteration has a durati
 ## Open Issues
 
 - How to respond to Pull Requests on an individual project?
-- Do we have time to add deployment as a feature?
+- Do we have time to add deployment to a cloud service?
