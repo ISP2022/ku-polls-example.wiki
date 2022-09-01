@@ -1,4 +1,5 @@
-> Write the requirements based on the following sources of information:
+> **TODO**: 
+> Write the requirements as a numbered list, based on these sources of information:
 > - class discussion of the assignment
 > - the example Vision Statement
 > - the example Software Development Plan
@@ -12,11 +13,10 @@ Characteristics of good requirements are:
 * Consistent
 * Complete
 * Feasible
-* Necessary
 * Unambiguous
 * Singular (one requirement is one thing)
 * Testable
-* Written in complete sentences with good English!
+* Written in complete sentences with grammatically correct English!
 
 "Clear" and "unambiguous" imply that requirements should be precise.
 
