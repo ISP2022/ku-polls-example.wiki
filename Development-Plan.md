@@ -1,8 +1,9 @@
-> The Project Plan (_aka_ Development Plan) describes
+> The Software Development Plan (_aka_ Project Plan) describes
 > - what you're going to do
 > - how you're going to do it
 > - how long it will take
 > - resources you need
+> - milestones and other ways to measure progress
 
 The application will be implemented in 3 iterations. Each iteration has a duration of 1 week.
 
@@ -18,8 +19,7 @@ The application will be implemented in 3 iterations. Each iteration has a durati
 |     2     | A Poll has an end date. No voting allowed after the end date.  | 
 |           | Question has methods for `is_published` and `can_vote` with unit tests.  |
 |           | Navigation: user can return to polls list screen from any page or view results w/o voting.|
-|           | Navigation: user can go directly to poll results page from the index.|
-|           | It is not necessary to use browser "Back" button to navigate between polls screens. |
+|           | Navigation: user can go directly to poll results page from the polls index.|
 |           | If user enters URL of a poll not yet published then redirect him to polls list page. |
 |           | Separate sensitive configuration data from code.               |
 |           | Automate running of unit tests.                             |
